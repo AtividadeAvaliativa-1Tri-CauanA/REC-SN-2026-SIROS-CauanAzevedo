@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T00:42:15.839866+00:00",
-  "data_referencia": "2026-12-25",
+  "updated_at": "2026-12-26T15:23:00.394607+00:00",
+  "data_referencia": "2026-12-26",
   "airport_icao": "SBMT",
   "airport_name": "SBMT",
   "airport_info": {
@@ -10,6 +10,51 @@
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
-  "arrivals": [],
+  "arrivals": [
+    {
+      "callsign": "ACN5964",
+      "numero_voo": "5964",
+      "airline_icao": "ACN",
+      "airline": "ACN",
+      "equipamento_icao": "C208",
+      "equipamento": "C208",
+      "assentos": "0",
+      "etapa": "1",
+      "tipo_operacao": "Domestico",
+      "tipo_servico": "SOBREVOOS OU TRASLADOS OPERACIONAIS DOMÉSTICA",
+      "origem_icao": "SBCT",
+      "destino_icao": "SBMT",
+      "partida_iso": "2026-12-26T12:35:00-03:00",
+      "chegada_iso": "2026-12-26T14:30:00-03:00",
+      "partida_brt": "12:35",
+      "chegada_brt": "14:30",
+      "status": "programado",
+      "fonte": "SIROS/ANAC",
+      "rota": "SBCT",
+      "rota_nome": "Curitiba"
+    },
+    {
+      "callsign": "ACN5963",
+      "numero_voo": "5963",
+      "airline_icao": "ACN",
+      "airline": "ACN",
+      "equipamento_icao": "C208",
+      "equipamento": "C208",
+      "assentos": "0",
+      "etapa": "1",
+      "tipo_operacao": "Domestico",
+      "tipo_servico": "SOBREVOOS OU TRASLADOS OPERACIONAIS DOMÉSTICA",
+      "origem_icao": "SBCF",
+      "destino_icao": "SBMT",
+      "partida_iso": "2026-12-26T13:05:00-03:00",
+      "chegada_iso": "2026-12-26T15:25:00-03:00",
+      "partida_brt": "13:05",
+      "chegada_brt": "15:25",
+      "status": "programado",
+      "fonte": "SIROS/ANAC",
+      "rota": "SBCF",
+      "rota_nome": "Belo Horizonte / Confins"
+    }
+  ],
   "departures": []
 }
