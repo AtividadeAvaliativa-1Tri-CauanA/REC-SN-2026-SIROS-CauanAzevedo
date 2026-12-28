@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T00:20:59.209741+00:00",
-  "data_referencia": "2026-12-27",
+  "updated_at": "2026-12-28T19:30:48.992294+00:00",
+  "data_referencia": "2026-12-28",
   "airport_icao": "SBMT",
   "airport_name": "SBMT",
   "airport_info": {
@@ -24,8 +24,8 @@
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
       "origem_icao": "SDAG",
       "destino_icao": "SBMT",
-      "partida_iso": "2026-12-27T14:05:00-03:00",
-      "chegada_iso": "2026-12-27T15:30:00-03:00",
+      "partida_iso": "2026-12-28T14:05:00-03:00",
+      "chegada_iso": "2026-12-28T15:30:00-03:00",
       "partida_brt": "14:05",
       "chegada_brt": "15:30",
       "status": "programado",
@@ -48,36 +48,14 @@
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
       "origem_icao": "SBMT",
       "destino_icao": "SDAG",
-      "partida_iso": "2026-12-27T09:00:00-03:00",
-      "chegada_iso": "2026-12-27T10:25:00-03:00",
+      "partida_iso": "2026-12-28T09:00:00-03:00",
+      "chegada_iso": "2026-12-28T10:25:00-03:00",
       "partida_brt": "09:00",
       "chegada_brt": "10:25",
       "status": "programado",
       "fonte": "SIROS/ANAC",
       "rota": "SDAG",
       "rota_nome": "SDAG"
-    },
-    {
-      "callsign": "ACN5871",
-      "numero_voo": "5871",
-      "airline_icao": "ACN",
-      "airline": "ACN",
-      "equipamento_icao": "C208",
-      "equipamento": "C208",
-      "assentos": "9",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "NÃO REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBMT",
-      "destino_icao": "SSBZ",
-      "partida_iso": "2026-12-27T10:00:00-03:00",
-      "chegada_iso": "2026-12-27T12:00:00-03:00",
-      "partida_brt": "10:00",
-      "chegada_brt": "12:00",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SSBZ",
-      "rota_nome": "SSBZ"
     }
   ]
 }
