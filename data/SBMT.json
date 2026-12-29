@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T19:30:48.992294+00:00",
-  "data_referencia": "2026-12-28",
+  "updated_at": "2026-12-29T16:50:33.791492+00:00",
+  "data_referencia": "2026-12-29",
   "airport_icao": "SBMT",
   "airport_name": "SBMT",
   "airport_info": {
@@ -24,8 +24,8 @@
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
       "origem_icao": "SDAG",
       "destino_icao": "SBMT",
-      "partida_iso": "2026-12-28T14:05:00-03:00",
-      "chegada_iso": "2026-12-28T15:30:00-03:00",
+      "partida_iso": "2026-12-29T14:05:00-03:00",
+      "chegada_iso": "2026-12-29T15:30:00-03:00",
       "partida_brt": "14:05",
       "chegada_brt": "15:30",
       "status": "programado",
@@ -48,14 +48,36 @@
       "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
       "origem_icao": "SBMT",
       "destino_icao": "SDAG",
-      "partida_iso": "2026-12-28T09:00:00-03:00",
-      "chegada_iso": "2026-12-28T10:25:00-03:00",
+      "partida_iso": "2026-12-29T09:00:00-03:00",
+      "chegada_iso": "2026-12-29T10:25:00-03:00",
       "partida_brt": "09:00",
       "chegada_brt": "10:25",
       "status": "programado",
       "fonte": "SIROS/ANAC",
       "rota": "SDAG",
       "rota_nome": "SDAG"
+    },
+    {
+      "callsign": "ACN5965",
+      "numero_voo": "5965",
+      "airline_icao": "ACN",
+      "airline": "ACN",
+      "equipamento_icao": "C208",
+      "equipamento": "C208",
+      "assentos": "0",
+      "etapa": "1",
+      "tipo_operacao": "Domestico",
+      "tipo_servico": "SOBREVOOS OU TRASLADOS OPERACIONAIS DOMÉSTICA",
+      "origem_icao": "SBMT",
+      "destino_icao": "SBKP",
+      "partida_iso": "2026-12-29T16:30:00-03:00",
+      "chegada_iso": "2026-12-29T17:10:00-03:00",
+      "partida_brt": "16:30",
+      "chegada_brt": "17:10",
+      "status": "programado",
+      "fonte": "SIROS/ANAC",
+      "rota": "SBKP",
+      "rota_nome": "Campinas / Viracopos"
     }
   ]
 }
